@@ -2,6 +2,7 @@ import { useState, useEffect, useRef, useCallback } from 'react';
 import Head from 'next/head';
 import Link from 'next/link';
 import ScopeSection from '../components/ScopeSection';
+import { CONTACT_EMAIL } from '../lib/contact';
 import projects from '../data/projects';
 
 // Dynamic project data from sync script
@@ -208,7 +209,7 @@ export default function HomePage() {
             </li>
             <li>
               <a
-                href="https://www.instagram.com/id_haumm/"
+                href="https://www.instagram.com/haumm.studio/"
                 target="_blank"
                 rel="noopener noreferrer"
               >INSTA</a>
@@ -333,8 +334,8 @@ export default function HomePage() {
               <li>{isKo ? '브랜드 공간 컨셉 기획 · SI 가이드북 · 실시설계 · 현장 감리' : 'Brand spatial concept · SI guidebook · Working drawings · On-site supervision'}</li>
               <li>
                 {isKo
-                  ? '현재 INIA GROUP 소속 프로젝트 리드 디자이너로 tofuG 멀티매장과 신규 브랜드 3개의 공간 디자인 총괄 중'
-                  : 'Currently Lead Designer at INIA GROUP, leading design for tofuG multi-stores and 3 new brand spaces'}
+                  ? '싱가포르 기반 · 한국어/영어 상담 가능'
+                  : 'Based in Singapore · Consultations in Korean and English'}
               </li>
             </ul>
           </div>
@@ -415,6 +416,9 @@ export default function HomePage() {
                 please reach out via email below.
               </p>
             )}
+            <p className="footer-text">
+              <a href={`mailto:${CONTACT_EMAIL}`}>{CONTACT_EMAIL}</a>
+            </p>
           </div>
           <div>
             <p className="footer-label">Site</p>
@@ -425,7 +429,7 @@ export default function HomePage() {
           </div>
         </div>
         <div className="footer-bottom">
-          <p className="footer-copy">&copy; 2025 Gonggan Ha-umm. All rights reserved.</p>
+          <p className="footer-copy">&copy; {new Date().getFullYear()} Gonggan Ha-umm. All rights reserved.</p>
           <p className="footer-copy">CRAFTING FROM TIP TO TOE</p>
         </div>
       </footer>
@@ -576,7 +580,7 @@ export default function HomePage() {
                   <div className="cm-exp">
                     <div className="cm-exp-header">
                       <span className="cm-exp-company">INITIA</span>
-                      <span className="cm-exp-period">2025 – Present</span>
+                      <span className="cm-exp-period">2026</span>
                     </div>
                     <span className="cm-exp-role">Spatial Branding Designer</span>
                     <ul className="cm-exp-works">

@@ -2,6 +2,7 @@ import { useState, useEffect, useCallback } from 'react';
 import Head from 'next/head';
 import Link from 'next/link';
 import ScopeSection from '../components/ScopeSection';
+import { CONTACT_EMAIL } from '../lib/contact';
 
 export default function InfoPage() {
   const [lang, setLangState] = useState('ko');
@@ -37,7 +38,7 @@ export default function InfoPage() {
             <Link href="/work-corp" className="info-nav-link">WORK(CORP.)</Link>
             <Link href="/info" className="info-nav-link" aria-current="page">INFO</Link>
             <a
-              href="https://www.instagram.com/id_haumm/"
+              href="https://www.instagram.com/haumm.studio/"
               target="_blank"
               rel="noopener noreferrer"
               className="info-nav-link"
@@ -105,14 +106,14 @@ export default function InfoPage() {
               </p>
             )}
             <p className="info-text info-text-mono">
-              <a href="mailto:wendydaydy@gmail.com">wendydaydy@gmail.com</a>
+              <a href={`mailto:${CONTACT_EMAIL}`}>{CONTACT_EMAIL}</a>
             </p>
             <p className="info-text info-text-mono">
               <a
-                href="https://www.instagram.com/id_haumm/"
+                href="https://www.instagram.com/haumm.studio/"
                 target="_blank"
                 rel="noopener noreferrer"
-              >@id_haumm</a>
+              >@haumm.studio</a>
             </p>
           </div>
 
@@ -132,7 +133,7 @@ export default function InfoPage() {
 
         <footer className="info-footer">
           <Link href="/" className="info-back">← {isKo ? '홈으로' : 'Back to home'}</Link>
-          <p className="info-copy">&copy; 2025 Gonggan Ha-umm. All rights reserved.</p>
+          <p className="info-copy">&copy; {new Date().getFullYear()} Gonggan Ha-umm. All rights reserved.</p>
         </footer>
 
         {/* next/link <Link> 앵커는 styled-jsx 스코프 해시를 못 받아 기본 파란 링크로 보임

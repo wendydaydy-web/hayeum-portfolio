@@ -91,7 +91,7 @@ function SiteNav({ sections = [] }) {
             <li><Link href="/work-corp">WORK(CORP.)</Link></li>
             <li><Link href="/info">INFO</Link></li>
             <li>
-              <a href="https://www.instagram.com/id_haumm/" target="_blank" rel="noopener noreferrer">INSTA</a>
+              <a href="https://www.instagram.com/haumm.studio/" target="_blank" rel="noopener noreferrer">INSTA</a>
             </li>
           </ul>
           <div className="nav-section" aria-hidden={!swapped}>

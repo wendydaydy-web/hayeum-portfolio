@@ -36,7 +36,7 @@ export default function WorkCorpPage() {
             <Link href="/work-corp" className="wc-nav-link" aria-current="page">WORK(CORP.)</Link>
             <Link href="/info" className="wc-nav-link">INFO</Link>
             <a
-              href="https://www.instagram.com/id_haumm/"
+              href="https://www.instagram.com/haumm.studio/"
               target="_blank"
               rel="noopener noreferrer"
               className="wc-nav-link"
@@ -110,7 +110,7 @@ export default function WorkCorpPage() {
             <div className="exp-item">
               <div className="exp-header">
                 <span className="exp-company">INITIA</span>
-                <span className="exp-period">2025 – Present</span>
+                <span className="exp-period">2026</span>
               </div>
               <span className="exp-role">Spatial Branding Designer</span>
               <ul className="exp-works">
