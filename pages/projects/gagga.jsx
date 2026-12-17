@@ -65,8 +65,8 @@ export default function Gagga() {
           <div>
             <p className="st-info-label">Work Scope</p>
             <p className="st-info-value">
-              <span data-ko>브랜드 기획 · VI · 공간 디자인</span>
-              <span data-en>Brand Planning · VI · Spatial Design</span>
+              <span data-ko>공간 컨셉 · 공간 디자인 · 설계도면 · SI 가이드북</span>
+              <span data-en>Spatial Concept · Spatial Design · Drawings · SI Guidebook</span>
             </p>
           </div>
           <div>
@@ -79,7 +79,7 @@ export default function Gagga() {
           <div>
             <p className="st-info-label">Partner</p>
             <p className="st-info-value">
-              <span className="st-info-line">CLIENT | Bodeum Company (강형욱)</span>
+              <span className="st-info-line">CLIENT | STUDIO EPISODE</span>
               <span className="st-info-line">AGENCY | SpreadWorks · Suwon · Wangsimni</span>
             </p>
           </div>
@@ -172,8 +172,8 @@ export default function Gagga() {
               <p className="st-section-label">03 — Store</p>
               <h2 className="st-section-title" data-ko>약방이 현실이 되다</h2>
               <h2 className="st-section-title" data-en>Where the Apothecary Comes to Life</h2>
-              <p className="st-section-desc" data-ko>왕십리 2호점 실제 완공 사진.</p>
-              <p className="st-section-desc" data-en>Wangsimni 2nd store — completed interior photography.</p>
+              <p className="st-section-desc" data-ko>왕십리 2호점 사진입니다. 1호점 이후 문을 연 매장으로, 설계에는 참여하지 않았습니다.</p>
+              <p className="st-section-desc" data-en>Photos of the Wangsimni store (No.2), opened after the first store. I was not involved in its design.</p>
             </Reveal>
             <div className="st-gallery-grid">
               <div className="st-item st-wide"><img src={I('interior.jpg')} alt="GAGGA Interior" loading="lazy" /></div>
@@ -281,6 +281,8 @@ export default function Gagga() {
               <Reveal className="st-card">
                 <h4>왕십리 2호점 · Now Open</h4>
                 <p className="st-card-sub">2025 · SpreadWorks Full Spatial Redesign</p>
+                <p className="st-card-sub" data-ko>설계 미참여</p>
+                <p className="st-card-sub" data-en>Not involved in design</p>
                 <p data-ko>서울특별시 성동구 왕십리 — SpreadWorks 풀 공간 리디자인</p>
                 <p data-en>Wangsimni, Seongdong-gu, Seoul — SpreadWorks full spatial redesign</p>
               </Reveal>
@@ -290,9 +292,9 @@ export default function Gagga() {
               <p className="st-section-label" style={{ marginTop: 80 }}>Credit</p>
             </Reveal>
             <div className="st-cards">
-              <Reveal className="st-card"><h4>Client</h4><p>Bodeum Company (강형욱 / Episode)</p></Reveal>
+              <Reveal className="st-card"><h4>Client</h4><p>STUDIO EPISODE</p></Reveal>
               <Reveal className="st-card"><h4>Design Agency</h4><p>SpreadWorks</p></Reveal>
-              <Reveal className="st-card"><h4>Role</h4><p>Brand Planning / VI / Spatial Design</p></Reveal>
+              <Reveal className="st-card"><h4>Role</h4><p>Spatial Concept · Spatial Design · Drawings · SI Guidebook</p></Reveal>
               <Reveal className="st-card"><h4>Location</h4><p>Suwon · Wangsimni, Seoul</p></Reveal>
             </div>
           </div>

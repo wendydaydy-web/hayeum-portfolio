@@ -33,8 +33,8 @@ const rawStores = [
     no: 1, name: 'Mandarin Gallery', city: 'Singapore', country: 'Singapore',
     openDate: '2025', status: 'open', byMe: true,
     address: '333A Orchard Rd, #03-30, Singapore 238867',
-    descKo: '싱가포르 최초의 프리미엄 두부 젤라또 — 1호점. 공간 컨셉·디자인·시공 전 과정 담당.',
-    descEn: "Singapore's first premium tofu gelato — the first store. Led concept, design and construction end-to-end.",
+    descKo: '싱가포르 최초의 프리미엄 두부 젤라또 — 1호점. 공간 컨셉 · 3D 모델링 · 설계도면 담당',
+    descEn: "Singapore's first premium tofu gelato — the first store. Spatial concept, 3D modeling and drawings.",
     // 1호점 타임랩스 (구 Design Process 영상). 비우면 검정 placeholder.
     video: 'https://framerusercontent.com/assets/aVYOmv4OpeHjgcDD1ZLrdcKk.mp4',
     mainImage: 'c75c6d_484e34ff6c744b8f9fbc8c867893796e~mv2.webp',
@@ -88,7 +88,8 @@ const rawStores = [
     placeId: '', url: '',
   },
 
-  // ── 브랜드 확장 (byMe:false) ──
+  // ── 브랜드 확장 (byMe:false) — 2026년 12월 기준 ──
+  // 말레이시아 · 운영 중
   {
     no: 101, name: 'MODU · TRX', city: 'Kuala Lumpur', country: 'Malaysia',
     openDate: '2025.11', status: 'open', byMe: false,
@@ -99,36 +100,82 @@ const rawStores = [
     placeId: '', url: '',
   },
   {
-    no: 102, name: 'Indonesia', city: 'Jakarta', country: 'Indonesia',
+    no: 102, name: '1 Utama', city: '', country: 'Malaysia',
+    openDate: '', status: 'open', byMe: false,
+    address: '', descKo: '', descEn: '',
+    mainImage: '', gallery: '', placeId: '', url: '',
+  },
+  {
+    no: 103, name: 'KLGCC Mall', city: '', country: 'Malaysia',
+    openDate: '', status: 'open', byMe: false,
+    address: '', descKo: '', descEn: '',
+    mainImage: '', gallery: '', placeId: '', url: '',
+  },
+  {
+    no: 104, name: 'Sunway Pyramid', city: '', country: 'Malaysia',
+    openDate: '', status: 'open', byMe: false,
+    address: '', descKo: '', descEn: '',
+    mainImage: '', gallery: '', placeId: '', url: '',
+  },
+
+  // 말레이시아 · 오픈 예정
+  {
+    no: 105, name: 'Pavilion KL', city: '', country: 'Malaysia',
+    openDate: 'Coming soon', status: 'soon', byMe: false,
+    address: '', descKo: '', descEn: '',
+    mainImage: '', gallery: '', placeId: '', url: '',
+  },
+  {
+    no: 106, name: '163 Retail Park', city: '', country: 'Malaysia',
+    openDate: 'Coming soon', status: 'soon', byMe: false,
+    address: '', descKo: '', descEn: '',
+    mainImage: '', gallery: '', placeId: '', url: '',
+  },
+
+  // 인도네시아 · 오픈 예정
+  {
+    no: 107, name: 'Indonesia', city: 'Jakarta', country: 'Indonesia',
     openDate: 'Coming soon', status: 'soon', byMe: false, address: '',
     descKo: '동일한 SI 가이드라인을 바탕으로 브랜드가 인도네시아로 확장 진행 중 (오픈 전).',
     descEn: 'Brand expansion into Indonesia in progress on the same SI guideline (not yet open).',
     mainImage: '', gallery: '', placeId: '', url: '',
   },
 
-  // ── 브랜드 확장 · 싱가폴 곧 오픈 (byMe:false, soon) — 내 작업 아님. 카운트/‘soon’ 표기만 ──
+  // ── 브랜드 확장 · 싱가폴 운영 중 (byMe:false) — 내 작업 아님 ──
   {
-    no: 103, name: 'Great World', city: 'Singapore', country: 'Singapore',
-    openDate: 'Coming soon', status: 'soon', byMe: false,
-    address: 'Great World MRT, Singapore',
-    descKo: '그레이트월드역 — 오픈 예정 (브랜드 확장).',
-    descEn: 'Great World MRT — coming soon (brand expansion).',
+    no: 108, name: 'Suntec City', city: 'Singapore', country: 'Singapore',
+    openDate: '', status: 'open', byMe: false,
+    address: '', descKo: '', descEn: '',
     mainImage: '', gallery: '', placeId: '', url: '',
   },
   {
-    no: 104, name: 'HarbourFront', city: 'Singapore', country: 'Singapore',
-    openDate: 'Coming soon', status: 'soon', byMe: false,
-    address: 'HarbourFront MRT, Singapore',
-    descKo: '하버프론트역 — 오픈 예정 (브랜드 확장).',
-    descEn: 'HarbourFront MRT — coming soon (brand expansion).',
+    no: 109, name: 'Waterway Point', city: 'Singapore', country: 'Singapore',
+    openDate: '', status: 'open', byMe: false,
+    address: '', descKo: '', descEn: '',
     mainImage: '', gallery: '', placeId: '', url: '',
   },
   {
-    no: 105, name: 'Raffles City', city: 'Singapore', country: 'Singapore',
-    openDate: 'Coming soon', status: 'soon', byMe: false,
-    address: 'Raffles City / City Hall MRT, Singapore',
-    descKo: '래플즈시티 — 오픈 예정 (브랜드 확장).',
-    descEn: 'Raffles City — coming soon (brand expansion).',
+    no: 110, name: 'Great World', city: 'Singapore', country: 'Singapore',
+    openDate: '', status: 'open', byMe: false,
+    address: '', descKo: '', descEn: '',
+    mainImage: '', gallery: '', placeId: '', url: '',
+  },
+  {
+    no: 111, name: 'Raffles City', city: 'Singapore', country: 'Singapore',
+    openDate: '', status: 'open', byMe: false,
+    address: '', descKo: '', descEn: '',
+    mainImage: '', gallery: '', placeId: '', url: '',
+  },
+  {
+    no: 112, name: 'VivoCity', city: 'Singapore', country: 'Singapore',
+    openDate: '', status: 'open', byMe: false,
+    address: '', descKo: '', descEn: '',
+    mainImage: '', gallery: '', placeId: '', url: '',
+  },
+  {
+    no: 113, name: 'Tampines', city: 'Singapore', country: 'Singapore',
+    openDate: '', status: 'open', byMe: false,
+    address: '', descKo: '', descEn: '',
     mainImage: '', gallery: '', placeId: '', url: '',
   },
 ];

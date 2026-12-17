@@ -330,7 +330,7 @@ export default function HomePage() {
             </p>
             <ul className="exp-works">
               <li>{isKo ? '20+ 프로젝트 총괄 (F&B · Retail · Pop-Up · VMD)' : '20+ projects directed (F&B · Retail · Pop-Up · VMD)'}</li>
-              <li>{isKo ? '3개국 프로젝트 수행 (Korea · Singapore · USA)' : 'Projects across 3 countries (Korea · Singapore · USA)'}</li>
+              <li>{isKo ? '2개국 프로젝트 수행 (Korea · Singapore)' : 'Projects across 2 countries (Korea · Singapore)'}</li>
               <li>{isKo ? '브랜드 공간 컨셉 기획 · SI 가이드북 · 실시설계 · 현장 감리' : 'Brand spatial concept · SI guidebook · Working drawings · On-site supervision'}</li>
               <li>
                 {isKo
@@ -582,7 +582,7 @@ export default function HomePage() {
                       <span className="cm-exp-company">INITIA</span>
                       <span className="cm-exp-period">2026</span>
                     </div>
-                    <span className="cm-exp-role">Spatial Branding Designer</span>
+                    <span className="cm-exp-role">Project Lead Designer</span>
                     <ul className="cm-exp-works">
                       <li>
                         <Link

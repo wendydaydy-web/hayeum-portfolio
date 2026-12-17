@@ -315,8 +315,8 @@ export default function Benson() {
         <section className="hero">
           <h1 className="hero-title">BENSON_<span className="hero-client">Hanwha Galleria</span></h1>
           <p className="hero-positioning">
-            <span data-ko>Fortune Global 500 기업 한화갤러리아의 신규 F&amp;B 브랜드 BENSON. 신규 브랜드의 플래그십 공간을 디자인하고 SI 가이드북을 제작했습니다.</span>
-            <span data-en>BENSON, a new F&amp;B brand by Hanwha Galleria — a Fortune Global 500 company. We designed the flagship space and produced the SI guidebook for the new brand.</span>
+            <span data-ko>Fortune Global 500 기업 한화갤러리아의 신규 F&amp;B 브랜드 BENSON. 신규 브랜드의 플래그십 디자인을 제안하고 SI 가이드북을 제작했습니다.</span>
+            <span data-en>BENSON, a new F&amp;B brand by Hanwha Galleria — a Fortune Global 500 company. I proposed the flagship design and produced the SI guidebook for the new brand.</span>
           </p>
           <p className="hero-desc">
             <span data-ko>볼드한 토핑과 풍부한 유지방의 깊은 맛이 감각을 깨우는 곳. 벤슨(BENSON)은 미국의 서브컬처와 스트릿 무드가 교차하며 만들어내는 역동적인 순간을 담았습니다.<br /><br />스케이트 파크의 에너지에서 시작된 대담한 곡선, 거친 콘크리트 위로 맥박처럼 흐르는 시그니처 레드. 파사드에서 내부로 이어지는 곡선형 퍼니처와 천장 조형물이 경계를 허물며, 당신을 자유로운 아웃도어 무드로 이끕니다. 이곳에서 아이스크림 한 스쿱은 단순한 디저트가 아닙니다 — 부드러운 텍스처와 청키한 토핑이 입안에서 리듬을 만들 때, 당신은 이 역동적인 세계의 일부가 됩니다.</span>
@@ -333,8 +333,8 @@ export default function Benson() {
           <div>
             <p className="info-label">Work Scope</p>
             <p className="info-value">
-              <span data-ko>공간 디자인 · SI 가이드북 제작</span>
-              <span data-en>Space Design · SI Guidebook</span>
+              <span data-ko>공간 컨셉 · SI 가이드북 · 그래픽 디자인</span>
+              <span data-en>Concept · SI Guide · Graphic Design</span>
             </p>
           </div>
           <div>

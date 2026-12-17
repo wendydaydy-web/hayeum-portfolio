@@ -62,8 +62,8 @@ export default function BodyGuard() {
           <div>
             <p className="st-info-label">Work Scope</p>
             <p className="st-info-value">
-              <span data-ko>공간 디자인 · SI 가이드 · 리브랜딩</span>
-              <span data-en>Space Design · SI Guide · Rebranding</span>
+              <span data-ko>공간 디자인 · SI 가이드 (적용 예정)</span>
+              <span data-en>Spatial Design · SI Guide (pending)</span>
             </p>
           </div>
           <div>
@@ -76,8 +76,8 @@ export default function BodyGuard() {
           <div>
             <p className="st-info-label">Partner</p>
             <p className="st-info-value">
-              <span className="st-info-line">CLIENT | BODYGUARD</span>
-              <span className="st-info-line">K-Underwear since 1995 · 2024</span>
+              <span className="st-info-line">CLIENT | Good People</span>
+              <span className="st-info-line">AGENCY | SpreadWorks · 2024</span>
             </p>
           </div>
         </section>
@@ -226,7 +226,7 @@ export default function BodyGuard() {
             </Reveal>
             <Reveal className="st-materials-grid">
               <div className="st-material-list">
-                <div className="st-material-item"><div className="st-material-swatch" style={{ background: 'linear-gradient(135deg, #d4c8a0, #c4b890)' }}></div><div><div className="st-mat-name">Wood</div><div className="st-mat-desc" data-ko>자작나무 합판</div><div className="st-mat-desc" data-en>Birch plywood</div></div></div>
+                <div className="st-material-item"><div className="st-material-swatch" style={{ background: 'linear-gradient(135deg, #d4c8a0, #c4b890)' }}></div><div><div className="st-mat-name">Wood</div><div className="st-mat-desc" data-ko>낙엽송 · 옻색 우드</div><div className="st-mat-desc" data-en>Larch · lacquer-toned wood</div></div></div>
                 <div className="st-material-item"><div className="st-material-swatch" style={{ background: '#6E6A29' }}></div><div><div className="st-mat-name">Paint (Olive)</div><div className="st-mat-desc" data-ko>올리브 그린 도장</div><div className="st-mat-desc" data-en>Olive green paint</div></div></div>
                 <div className="st-material-item"><div className="st-material-swatch" style={{ background: '#C8C1EF' }}></div><div><div className="st-mat-name">Paint (Lavender)</div><div className="st-mat-desc" data-ko>라벤더 도장</div><div className="st-mat-desc" data-en>Lavender paint</div></div></div>
                 <div className="st-material-item"><div className="st-material-swatch" style={{ background: 'linear-gradient(135deg, #e8c8c0, #dbb8b0)' }}></div><div><div className="st-mat-name">Paint (Pink)</div><div className="st-mat-desc" data-ko>핑크 도장</div><div className="st-mat-desc" data-en>Pink paint</div></div></div>

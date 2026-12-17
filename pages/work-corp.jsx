@@ -112,7 +112,7 @@ export default function WorkCorpPage() {
                 <span className="exp-company">INITIA</span>
                 <span className="exp-period">2026</span>
               </div>
-              <span className="exp-role">Spatial Branding Designer</span>
+              <span className="exp-role">Project Lead Designer</span>
               <ul className="exp-works">
                 <li>
                   <Link href="/projects/tofug" className="exp-link">

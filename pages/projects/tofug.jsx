@@ -48,8 +48,8 @@ function StoreCard({ store }) {
       <div className="st-store-tagrow">
         {store.byMe ? (
           <>
-            <span className="st-store-tag mine" data-ko>설계 · 시공 by 공간하음</span>
-            <span className="st-store-tag mine" data-en>Designed &amp; Built</span>
+            <span className="st-store-tag mine" data-ko>{store.no === 1 ? '공간 디자인 by 공간하음' : 'INITIA GROUP · 리드 디자이너'}</span>
+            <span className="st-store-tag mine" data-en>{store.no === 1 ? 'Designed by Haumm Studio' : 'Lead Designer at INITIA GROUP'}</span>
           </>
         ) : (
           <>
@@ -721,8 +721,8 @@ export default function TofuG() {
         <section className="st-hero">
           <h1 className="st-hero-title">TOFU · G</h1>
           <p className="st-hero-positioning">
-            <span data-ko>9개월 만에 {countryCount}개국으로 확장한 글로벌 F&amp;B 브랜드 TOFU · G. 1~{byMeCount}호점 공간 디자인과 SI 시스템을 구축했습니다.</span>
-            <span data-en>TOFU · G, a global F&amp;B brand that scaled to {countryCount} countries in just 9 months. I built the spatial design and SI system for stores 1–{byMeCount}.</span>
+            <span data-ko>2주 단기 팝업에서 시작해, 2026년 12월 기준 싱가포르 10개 · 말레이시아 4개 매장을 운영하고 인도네시아 오픈을 앞두고 있습니다.</span>
+            <span data-en>From a two-week pop-up to 10 stores in Singapore and 4 in Malaysia as of December 2026, with Indonesia opening soon.</span>
           </p>
           <p className="st-hero-desc">
             <span data-ko>한국 전통 두부 제조의 정성을 담은 프리미엄 젤라또 브랜드 TOFU · G. 맷돌과 한국 전통 주방에서 영감받은 공간 디자인·브랜딩으로, 싱가포르 오차드 로드에서 시작해 말레이시아·인도네시아로 확장 중입니다.</span>
@@ -741,8 +741,6 @@ export default function TofuG() {
         {/* ── STAT BAND (시스템 설계자 포지션) ── */}
         <section className="st-statband" aria-label="Key metrics">
           <div className="st-statband-line">
-            <span className="st-statband-item"><span className="st-statband-num">9</span><span className="st-statband-unit">Months</span></span>
-            <span className="st-statband-dot" aria-hidden="true">·</span>
             <span className="st-statband-item"><span className="st-statband-num">{byMeCount}</span><span className="st-statband-unit">Stores</span></span>
             <span className="st-statband-dot" aria-hidden="true">·</span>
             <span className="st-statband-item"><span className="st-statband-num">1</span><span className="st-statband-unit">Spatial System</span></span>
@@ -756,8 +754,8 @@ export default function TofuG() {
           <div>
             <p className="st-info-label">Work Scope</p>
             <p className="st-info-value">
-              <span data-ko>공간 디자인 · 브랜딩 · 시공 · 브랜드 공간 가이드</span>
-              <span data-en>Spatial Design · Branding · Construction · Spatial Guide</span>
+              <span data-ko>공간 컨셉 · 3D 모델링 · 설계도면 · SI 가이드</span>
+              <span data-en>Spatial Concept · 3D Modeling · Drawings · SI Guide</span>
             </p>
           </div>
           <div>
